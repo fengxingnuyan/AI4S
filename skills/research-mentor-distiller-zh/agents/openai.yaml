@@ -1,0 +1,5 @@
+interface:
+  display_name: "科研导师蒸馏"
+  short_description: "把公开研究轨迹蒸馏成导师 skill 骨架"
+  brand_color: "#0F766E"
+  default_prompt: "Use $research-mentor-distiller-zh to distill a scholar's public papers, homepage, talks, and research traces into a Chinese research mentor skill skeleton with evidence levels, methodology patterns, and honest limits."
