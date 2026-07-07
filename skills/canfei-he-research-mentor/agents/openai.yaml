@@ -1,0 +1,5 @@
+interface:
+  display_name: "贺灿飞科研导师"
+  short_description: "用贺灿飞公开研究轨迹做科研选题与 framing"
+  brand_color: "#0E7490"
+  default_prompt: "Use $canfei-he-research-mentor to critique a research idea, map literature, or sharpen a China-focused economic geography question using Canfei He's public research taste with honest evidence boundaries."

@@ -1,0 +1,56 @@
+{
+  "schema_version": "1.0",
+  "target": "mentor-skill",
+  "skill_name": "canfei-he-research-mentor",
+  "version_claimed": "v1",
+  "subject": {
+    "name_zh": "贺灿飞",
+    "name_en": "Canfei He",
+    "field": [
+      "economic geography",
+      "industrial location",
+      "regional development",
+      "urbanization",
+      "environment and energy"
+    ]
+  },
+  "evidence": {
+    "publication_count": 51,
+    "abstracts_count": 0,
+    "pdf_downloaded": 0,
+    "fulltext_extracted": 0,
+    "directions_covered": [
+      "globalization-fdi-export-geography",
+      "regional-industrial-dynamics-and-resilience",
+      "urbanization-land-and-governance",
+      "environment-energy-and-green-transition"
+    ],
+    "sources": [
+      "official-profile-notes",
+      "candidate-works-notes",
+      "homepage-publication-index"
+    ]
+  },
+  "validation": {
+    "forward_tests": 0,
+    "notes": [
+      "Package assembled as an installable v1 skill.",
+      "Homepage publication parser tested locally against Canfei He teacher homepage HTML."
+    ]
+  },
+  "fallback": {
+    "used": true,
+    "attempts": [
+      {
+        "type": "homepage-html-parser-upgrade",
+        "status": "completed",
+        "note": "Added faculty-homepage paragraph-list publication extraction."
+      },
+      {
+        "type": "offline-local-notes",
+        "status": "completed",
+        "note": "Used profile and candidate-work notes as conservative supporting evidence."
+      }
+    ]
+  }
+}
